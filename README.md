@@ -2,7 +2,7 @@
 
 <p align="center">
   <em>
-    Second-year student pursuing <strong>Bachelor in Data Science & AI from IIT Guwahati</strong>.<br>
+    Final student pursuing <strong>Bachelor in Data Science & AI from IIT Guwahati</strong>.<br>
     Passionate about solving real-world problems through tech, with a keen interest in <strong>Problem Solving</strong> and <strong> Machine Learning<strong>.
   </em>
 </p>
